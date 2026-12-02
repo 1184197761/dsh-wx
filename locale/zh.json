@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "微信查询",
+    "description": "只读查询本机微信聊天记录：会话列表、消息历史、全库关键词检索（含企业微信互通）",
+    "detail": "四个只读工具：wx_status 查环境、wx_chats 找会话 username、wx_messages 读某会话、wx_search 全库关键词检索。读取层复用本机已验证的 SQLCipher 只读驱动，不发消息、不改数据。"
+  }
+}

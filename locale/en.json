@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "WeChat Query",
+    "description": "Read-only WeChat query: chat list, message history, and full local keyword search including WeCom interop",
+    "detail": "Four read-only tools: wx_status checks the environment, wx_chats resolves a chat username, wx_messages reads one conversation, wx_search scans every shard by keyword. The reader reuses the verified local SQLCipher read-only driver; it never sends messages or modifies data."
+  }
+}

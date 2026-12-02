@@ -1,0 +1,49 @@
+{
+  "name": "dsh-wx",
+  "version": "0.1.0",
+  "description": "Read-only WeChat query tools for DeepSeek Harness: chat list, message history, full-shard keyword search, and time-window scan",
+  "type": "module",
+  "license": "MIT",
+  "author": "wwz",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "wechat",
+    "weixin",
+    "sqlcipher",
+    "read-only"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1184197761/dsh-wx.git"
+  },
+  "homepage": "https://github.com/1184197761/dsh-wx#readme",
+  "bugs": {
+    "url": "https://github.com/1184197761/dsh-wx/issues"
+  },
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "sidecar.py",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

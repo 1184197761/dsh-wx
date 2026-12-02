@@ -1,0 +1,8 @@
+- insert:
+    - id: wx
+      name: 'dsh-wx'
+      config:
+        python: python
+        # readerRoot is omitted on purpose: sidecar.py derives it from DSH_HOME.
+        # Set it only when dsh-wechat-todo lives somewhere unusual.
+        # readerRoot: 'C:/path/to/dsh-wechat-todo/bridge'
